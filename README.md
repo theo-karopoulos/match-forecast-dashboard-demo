@@ -41,6 +41,9 @@ Ordered from decision to evidence:
 Open `docs/index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main` → `/docs`).
 Pick a match in the selector at the top; use the header buttons for the analyst report and track record.
 
+## Data
+Everything in this repository is **simulated**: a random-seed league with fictional clubs, players, referees, results and prices. No real match data is included or redistributed. The modelling code accepts any match-level table (see the benchmark repo's data guide), so real results can only be used with data you have the right to use.
+
 ## What is and is not in this repository
 | Included | Not included |
 |---|---|
